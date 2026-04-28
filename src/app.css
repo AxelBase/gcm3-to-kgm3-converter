@@ -1,0 +1,56 @@
+:root {
+    --brand-green: #317F43;
+    --brand-green-hover: #3c9a52;
+    --brand-light-green: #eaf2eb;
+    --brand-shadow: rgba(49, 127, 67, 0.15);
+    --transition-smooth: all 0.4s cubic-bezier(0.175, 0.885, 0.32, 1.275);
+}
+
+body {
+    font-family: 'Poppins', system-ui, -apple-system, sans-serif;
+    background-color: #fdfdfd;
+    color: #333;
+    overflow-x: hidden;
+    padding-bottom: 70px; /* Space for fixed footer */
+}
+
+/* Bubbly Card Style */
+.card {
+    border: none;
+    box-shadow: 0 15px 35px var(--brand-shadow);
+    border-radius: 24px;
+    transition: var(--transition-smooth);
+}
+
+.card:hover {
+    transform: translateY(-5px);
+}
+
+/* Smooth Inputs */
+.form-control {
+    border-radius: 15px;
+    border: 2px solid #eee;
+    transition: var(--transition-smooth);
+}
+
+.form-control:focus {
+    border-color: var(--brand-green);
+    box-shadow: 0 0 0 4px var(--brand-light-green);
+    transform: scale(1.02);
+}
+
+/* Transitions */
+a, button {
+    transition: var(--transition-smooth);
+}
+
+.invalid-input {
+    border-color: #dc3545 !important;
+    animation: shake 0.5s;
+}
+
+@keyframes shake {
+    0%, 100% { transform: translateX(0); }
+    25% { transform: translateX(-5px); }
+    75% { transform: translateX(5px); }
+}
